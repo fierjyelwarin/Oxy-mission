@@ -1,0 +1,30 @@
+.region-map-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr 0.8fr;
+    align-items: center;
+    gap: 16px;
+}
+
+.dot-world-map {
+    width: 100%;
+    height: auto;
+    max-height: 170px;
+}
+
+.map-pulse {
+    fill: #f59e0b;
+    filter: drop-shadow(0 0 6px rgba(245, 158, 11, 0.9));
+}
+
+.map-pulse.active-node {
+    fill: #ffffff;
+    stroke: #f59e0b;
+    stroke-width: 3px;
+}
+
+.custom-check {
+    accent-color: var(--accent-orange);
+    width: 14px;
+    height: 14px;
+    cursor: pointer;
+}
